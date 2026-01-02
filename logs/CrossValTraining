@@ -1,0 +1,50 @@
+2025-07-28 18:38:28,037 - CrossValTraining - INFO - ==============New CrossValTraining==============
+2025-07-28 18:38:28,037 - CrossValTraining - INFO - hyperparameters = NUM_EPOCHS:2 HIDDEN_STATE:64 POS_WEIGHT:2 DROPOUT RATE:0.15 K-FOLDS:4
+2025-07-28 18:38:28,567 - CrossValTraining - INFO - --Fold 1/4--
+2025-07-28 18:39:31,359 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 30.8595
+2025-07-28 18:40:33,586 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 61.4802
+2025-07-28 18:40:43,212 - CrossValTraining - INFO - Validation Loss for fold 1: 77.5764
+2025-07-28 18:40:43,215 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'
+2025-07-28 18:40:43,283 - CrossValTraining - INFO - --Fold 2/4--
+2025-07-28 18:41:47,084 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 35.9364
+2025-07-28 18:42:49,011 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 91.4330
+2025-07-28 18:42:58,582 - CrossValTraining - INFO - Validation Loss for fold 2: 77.0721
+2025-07-28 18:42:58,583 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'
+2025-07-28 18:42:58,650 - CrossValTraining - INFO - --Fold 3/4--
+2025-07-28 18:44:01,695 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 32.1252
+2025-07-28 18:45:04,514 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 78.7057
+2025-07-28 18:45:14,189 - CrossValTraining - INFO - Validation Loss for fold 3: 94.3826
+2025-07-28 18:45:14,262 - CrossValTraining - INFO - --Fold 4/4--
+2025-07-28 18:46:15,734 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 32.6976
+2025-07-28 18:47:17,091 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 73.9632
+2025-07-28 18:47:26,786 - CrossValTraining - INFO - Validation Loss for fold 4: 90.6658
+2025-07-28 19:28:43,788 - CrossValTraining - INFO - ==============New CrossValTraining==============
+2025-07-28 19:28:43,791 - CrossValTraining - INFO - hyperparameters = NUM_EPOCHS:2 HIDDEN_STATE:64 POS_WEIGHT:2 DROPOUT RATE:0.15 K-FOLDS:4
+2025-07-28 19:28:44,291 - CrossValTraining - INFO - --Fold 1/4--
+2025-07-28 19:29:50,253 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 0.0718
+2025-07-28 19:30:56,016 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 0.0532
+2025-07-28 19:31:06,039 - CrossValTraining - INFO - Validation Loss for fold 1: 0.0427
+2025-07-28 19:31:06,042 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'
+2025-07-28 19:31:06,120 - CrossValTraining - INFO - --Fold 2/4--
+2025-07-28 19:32:11,762 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 0.0708
+2025-07-28 19:33:17,739 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 0.0545
+2025-07-28 19:33:27,484 - CrossValTraining - INFO - Validation Loss for fold 2: 0.0523
+2025-07-28 19:33:27,552 - CrossValTraining - INFO - --Fold 3/4--
+2025-07-28 19:34:32,729 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 0.0696
+2025-07-28 19:35:38,836 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 0.0540
+2025-07-28 19:35:48,643 - CrossValTraining - INFO - Validation Loss for fold 3: 0.0347
+2025-07-28 19:35:48,643 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'
+2025-07-28 19:35:48,711 - CrossValTraining - INFO - --Fold 4/4--
+2025-07-28 19:36:53,944 - CrossValTraining - INFO - Epoch [1/2], Avg Loss: 0.0706
+2025-07-28 19:37:59,824 - CrossValTraining - INFO - Epoch [2/2], Avg Loss: 0.0523
+2025-07-28 19:38:09,394 - CrossValTraining - INFO - Validation Loss for fold 4: 0.0382
+2025-07-28 19:50:41,978 - CrossValTraining - INFO - ==============New CrossValTraining==============
+2025-07-28 19:50:41,979 - CrossValTraining - INFO - hyperparameters = NUM_EPOCHS:1 HIDDEN_STATE:64 POS_WEIGHT:2 DROPOUT RATE:0.15 K-FOLDS:2
+2025-07-28 19:50:42,528 - CrossValTraining - INFO - --Fold 1/2--
+2025-07-28 19:51:26,736 - CrossValTraining - INFO - Epoch [1/1], Avg Loss: 0.0803
+2025-07-28 19:51:46,780 - CrossValTraining - INFO - Validation Loss for fold 1: 0.0468
+2025-07-28 19:51:46,784 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'
+2025-07-28 19:51:46,891 - CrossValTraining - INFO - --Fold 2/2--
+2025-07-28 19:52:31,039 - CrossValTraining - INFO - Epoch [1/1], Avg Loss: 0.0768
+2025-07-28 19:52:50,479 - CrossValTraining - INFO - Validation Loss for fold 2: 0.0401
+2025-07-28 19:52:50,480 - CrossValTraining - INFO - Model saved to '../models/k_fold_model.pth'

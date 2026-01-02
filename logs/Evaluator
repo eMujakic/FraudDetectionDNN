@@ -1,0 +1,160 @@
+2025-07-28 18:47:26,794 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 18:47:26,795 - ModelEvaluator - INFO - Loaded model weights from '../models/k_fold_model.pth'
+2025-07-28 18:47:43,340 - ModelEvaluator - INFO - Precision: 0.9978
+2025-07-28 18:47:46,260 - ModelEvaluator - INFO - F1 Score: 0.4818
+2025-07-28 18:47:47,674 - ModelEvaluator - INFO - Accuracy: 0.6585
+2025-07-28 18:47:49,417 - ModelEvaluator - INFO - Confusion Matrix:
+[[1270124     884]
+ [ 867204  403551]]
+2025-07-28 19:09:24,841 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:09:24,848 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:09:41,567 - ModelEvaluator - INFO - Precision: 0.8381
+2025-07-28 19:09:44,411 - ModelEvaluator - INFO - F1 Score: 0.6115
+2025-07-28 19:09:45,870 - ModelEvaluator - INFO - Accuracy: 0.6943
+2025-07-28 19:09:47,586 - ModelEvaluator - INFO - Confusion Matrix:
+[[1153120  118098]
+ [ 658985  611560]]
+2025-07-28 19:15:45,679 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:15:45,686 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:16:01,493 - ModelEvaluator - INFO - Precision: 0.9804
+2025-07-28 19:16:04,375 - ModelEvaluator - INFO - F1 Score: 0.9885
+2025-07-28 19:16:05,766 - ModelEvaluator - INFO - Accuracy: 0.9884
+2025-07-28 19:16:07,499 - ModelEvaluator - INFO - Confusion Matrix:
+[[1244537   25318]
+ [   4126 1267782]]
+2025-07-28 19:23:25,107 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:23:25,113 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:23:41,303 - ModelEvaluator - INFO - Precision: 0.9914
+2025-07-28 19:23:44,169 - ModelEvaluator - INFO - F1 Score: 0.9926
+2025-07-28 19:23:45,554 - ModelEvaluator - INFO - Accuracy: 0.9926
+2025-07-28 19:23:47,361 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259976   10955]
+ [   7830 1263002]]
+2025-07-28 19:38:09,403 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:38:09,405 - ModelEvaluator - INFO - Loaded model weights from '../models/k_fold_model.pth'
+2025-07-28 19:38:25,426 - ModelEvaluator - INFO - Precision: 0.9922
+2025-07-28 19:38:28,313 - ModelEvaluator - INFO - F1 Score: 0.9935
+2025-07-28 19:38:29,715 - ModelEvaluator - INFO - Accuracy: 0.9935
+2025-07-28 19:38:31,468 - ModelEvaluator - INFO - Confusion Matrix:
+[[1260891    9972]
+ [   6658 1264242]]
+2025-07-28 19:38:43,501 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:38:43,510 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:38:59,348 - ModelEvaluator - INFO - Precision: 0.7259
+2025-07-28 19:39:02,195 - ModelEvaluator - INFO - F1 Score: 0.7279
+2025-07-28 19:39:03,567 - ModelEvaluator - INFO - Accuracy: 0.7270
+2025-07-28 19:39:05,283 - ModelEvaluator - INFO - Confusion Matrix:
+[[919350 350576]
+ [343447 928390]]
+2025-07-28 19:40:36,657 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:40:36,661 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:40:52,906 - ModelEvaluator - INFO - Precision: 0.7254
+2025-07-28 19:40:56,218 - ModelEvaluator - INFO - F1 Score: 0.7277
+2025-07-28 19:40:57,674 - ModelEvaluator - INFO - Accuracy: 0.7268
+2025-07-28 19:40:59,559 - ModelEvaluator - INFO - Confusion Matrix:
+[[919559 351278]
+ [343027 927899]]
+2025-07-28 19:41:29,065 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:41:29,072 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:41:45,223 - ModelEvaluator - INFO - Precision: 0.7254
+2025-07-28 19:41:48,114 - ModelEvaluator - INFO - F1 Score: 0.7277
+2025-07-28 19:41:49,505 - ModelEvaluator - INFO - Accuracy: 0.7268
+2025-07-28 19:41:51,254 - ModelEvaluator - INFO - Confusion Matrix:
+[[919559 351278]
+ [343027 927899]]
+2025-07-28 19:47:48,470 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:47:48,476 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:48:05,411 - ModelEvaluator - INFO - Precision: 0.9846
+2025-07-28 19:48:08,321 - ModelEvaluator - INFO - F1 Score: 0.9906
+2025-07-28 19:48:09,722 - ModelEvaluator - INFO - Accuracy: 0.9905
+2025-07-28 19:48:11,569 - ModelEvaluator - INFO - Confusion Matrix:
+[[1251044   19793]
+ [   4359 1266567]]
+2025-07-28 19:48:17,554 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:48:17,559 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:48:34,016 - ModelEvaluator - INFO - Precision: 0.9846
+2025-07-28 19:48:36,890 - ModelEvaluator - INFO - F1 Score: 0.9906
+2025-07-28 19:48:38,276 - ModelEvaluator - INFO - Accuracy: 0.9905
+2025-07-28 19:48:40,004 - ModelEvaluator - INFO - Confusion Matrix:
+[[1251044   19793]
+ [   4359 1266567]]
+2025-07-28 19:52:50,488 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:52:50,489 - ModelEvaluator - INFO - Loaded model weights from '../models/k_fold_model.pth'
+2025-07-28 19:53:08,322 - ModelEvaluator - INFO - Precision: 0.9892
+2025-07-28 19:53:11,431 - ModelEvaluator - INFO - F1 Score: 0.9920
+2025-07-28 19:53:12,814 - ModelEvaluator - INFO - Accuracy: 0.9920
+2025-07-28 19:53:14,560 - ModelEvaluator - INFO - Confusion Matrix:
+[[1257091   13746]
+ [   6598 1264328]]
+2025-07-28 19:53:20,503 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 19:53:20,509 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 19:53:36,567 - ModelEvaluator - INFO - Precision: 0.9846
+2025-07-28 19:53:39,520 - ModelEvaluator - INFO - F1 Score: 0.9906
+2025-07-28 19:53:40,913 - ModelEvaluator - INFO - Accuracy: 0.9905
+2025-07-28 19:53:42,646 - ModelEvaluator - INFO - Confusion Matrix:
+[[1251044   19793]
+ [   4359 1266567]]
+2025-07-28 20:11:00,074 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 20:11:00,081 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 20:11:16,038 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-28 20:11:18,898 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-28 20:11:20,264 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-28 20:11:21,988 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-28 20:45:24,123 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-28 20:45:24,130 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-28 20:45:40,638 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-28 20:45:43,499 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-28 20:45:44,869 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-28 20:45:46,579 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-29 07:25:32,379 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-29 07:25:32,382 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-29 07:25:48,176 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-29 07:25:51,017 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-29 07:25:52,388 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-29 07:25:54,098 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-29 10:37:59,265 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-29 10:37:59,269 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-29 10:38:15,155 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-29 10:38:17,972 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-29 10:38:19,331 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-29 10:38:21,043 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-29 20:54:42,396 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-29 20:54:42,402 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-29 20:54:58,399 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-29 20:55:01,290 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-29 20:55:02,703 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-29 20:55:04,441 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-30 12:58:08,517 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-30 12:58:08,522 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-30 12:58:24,368 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-30 12:58:27,257 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-30 12:58:28,641 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-30 12:58:30,382 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-07-31 13:30:14,594 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-07-31 13:30:14,600 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-07-31 13:30:30,346 - ModelEvaluator - INFO - Precision: 0.9911
+2025-07-31 13:30:33,234 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-07-31 13:30:34,637 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-07-31 13:30:36,387 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
+2025-08-02 14:49:17,508 - ModelEvaluator - INFO - ==============New Evaluation==============
+2025-08-02 14:49:17,513 - ModelEvaluator - INFO - Loaded model weights from '../models/optimal_model.pth'
+2025-08-02 14:49:33,488 - ModelEvaluator - INFO - Precision: 0.9911
+2025-08-02 14:49:36,374 - ModelEvaluator - INFO - F1 Score: 0.9936
+2025-08-02 14:49:37,746 - ModelEvaluator - INFO - Accuracy: 0.9936
+2025-08-02 14:49:39,483 - ModelEvaluator - INFO - Confusion Matrix:
+[[1259459   11378]
+ [   4962 1265964]]
